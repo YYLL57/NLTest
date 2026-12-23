@@ -6,3 +6,5 @@ NLTest 是yyll新的框架（搭配不同测试子项（Userstep\Step下的VI）
 NLTest is a new framework developed by yyll, which combines different test sub items (VI under Userstep \ Step) to form different test formulas. Partially based on Ytester development experience (sequence editor), using the same variables and expression engine library as Ytester, but different from Ytester. For example, it is open-source and single threaded, using RUNVI (which may have root blocking issues) and configuring input and output using controls on the wiring panel, more like TestStand.At present, Ver0.10 version is already usable.
 
 ![image](https://github.com/YYLL57/NLTest/blob/main/sss1.png)
+
+![image](https://github.com/YYLL57/NLTest/blob/main/sss2.png)
